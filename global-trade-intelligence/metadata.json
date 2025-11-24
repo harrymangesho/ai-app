@@ -1,0 +1,7 @@
+{
+  "name": "Global Trade Intelligence",
+  "description": "A universal trading intelligence engine for Crypto, Stocks, Forex, and Commodities. Features CVI Pixel Scanning, Virtual Indicator Engine, and Global Market Data Verification.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
